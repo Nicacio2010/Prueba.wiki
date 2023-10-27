@@ -14,7 +14,8 @@ En este modo el sensor detecta 8 colores diferentes, cada color que detecta el s
 el sensor también puede generar los valores sin procesar de rojo, verde y azul (RGB) por separado. 
 Los valores de los colores son:
 Modo	Rango de salida
-Color	-1 = Sin objeto 0 = Negro (LEGO:26; R:0, G:0, B:0)
+Color	
+* -1 = Sin objeto 0 = Negro (LEGO:26; R:0, G:0, B:0)
 * 2 = Magenta (LEGO:124; R:144, G:31, B:118)
 * 3 = Azul (LEGO :23; R:30, G:90, B:168)
 * 4 = Turquesa (LEGO:322; R:104, G:195, B226)

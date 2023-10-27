@@ -1,4 +1,4 @@
-Para empezar el sensor de color LEGO Spike tiene sus Características clave las cuáles son:
+# Para empezar el sensor de color LEGO Spike tiene sus Características clave las cuáles son:
 
 Frecuencia de muestreo del sensor: 100 Hz
 Distancia de lectura óptima: 16 mm (dependiendo del tamaño, color y superficie del objeto)
@@ -6,7 +6,7 @@ Tres LED controlados individualmente (solo Python)
 
   ![](https://eshop.edutecnologica.com.ar/wp-content/uploads/2020/05/45605-Sensor-Color-Spike.jpg)
 
-Ademas este sensor de color LEGO tiene 3 modos principales:
+## Ademas este sensor de color LEGO tiene 3 modos principales:
 Color: 
 En este modo el sensor detecta 8 colores diferentes, cada color que detecta el sensor de LEGO está representado por un valor,
 el sensor también puede generar los valores sin procesar de rojo, verde y azul (RGB) por separado. 

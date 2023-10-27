@@ -1,2 +1,12 @@
 Welcome to the Prueba wiki!
-![](https://www.robotix.es/blog/wp-content/uploads/2020/01/programa2.png)
+dfg
+sd
+tg
+df
+gds
+g
+sd
+g
+sd
+g
+

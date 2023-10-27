@@ -1,3 +1,5 @@
+
+
 # Para empezar el sensor de color LEGO Spike tiene sus Características clave las cuáles son:
 
 Frecuencia de muestreo del sensor: 100 Hz

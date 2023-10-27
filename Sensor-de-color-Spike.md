@@ -15,13 +15,13 @@ el sensor también puede generar los valores sin procesar de rojo, verde y azul 
 Los valores de los colores son:
 Modo	Rango de salida
 Color	-1 = Sin objeto 0 = Negro (LEGO:26; R:0, G:0, B:0)
-1 = Magenta (LEGO:124; R:144, G:31, B:118)
-3 = Azul (LEGO :23; R:30, G:90, B:168)
-4 = Turquesa (LEGO:322; R:104, G:195, B226)
-5 = Verde (LEGO:28; R:0, G:133, B :43)
-7 = Amarillo (LEGO:24; R:250, G:200, B:10) 9
-= Rojo (LEGO:21; R:180, G:0, B:0)
-10 = Blanco (LEGO:01 ; R:244, G:244, B:244)
+* 2 = Magenta (LEGO:124; R:144, G:31, B:118)
+* 3 = Azul (LEGO :23; R:30, G:90, B:168)
+* 4 = Turquesa (LEGO:322; R:104, G:195, B226)
+* 5 = Verde (LEGO:28; R:0, G:133, B :43)
+* 7 = Amarillo (LEGO:24; R:250, G:200, B:10) 
+* 9 = Rojo (LEGO:21; R:180, G:0, B:0)
+* 10 = Blanco (LEGO:01 ; R:244, G:244, B:244)
 Luz reflejada	0% = sin reflejo, 100% = muy reflectante
 Luz ambiental ( solo Python )	0% = oscuro, 100% = brillante
 

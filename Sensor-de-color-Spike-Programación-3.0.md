@@ -4,5 +4,9 @@ Para utilizar el módulo Sensor de Color, añade la siguiente instrucción de im
 
 `import color_sensor`
 
-Todas las funciones del módulo deben llamarse `color_sensor` 
+Todas las funciones del módulo deben llamarse `color_sensor` como un prefijo así:
+
+`color_sensor.reflection(port.A)`
+
+
 

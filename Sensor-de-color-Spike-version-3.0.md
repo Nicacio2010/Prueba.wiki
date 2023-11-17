@@ -43,6 +43,10 @@ en este modo, el sensor de color mide la cantidad de luz en su entorno, sin prod
 de luz ambiental, se mide como un porcentaje del 0 al 100. Siendo 0 muy oscuro y 100 muy brillante.
 Esto significa que su robot puede estar programado para emitir una alarma al salir el sol por la mañana o para detenerse si las luces se apagan.
 
+## Qué tipo de materiales afectan la lectura del Sensor de Color:
+En cuanto al material no se menciona nada de cómo afecta la frecuencia de muestreo. Sin embargo dependiendo del contexto puede afectar la posición del sensor, si sucede algo como esto hay que col0car el sensor en un ángulo específico.
+
+
 
 
 

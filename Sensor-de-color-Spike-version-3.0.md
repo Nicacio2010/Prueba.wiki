@@ -37,11 +37,15 @@ Luz ambiental ( solo Python )	0% = oscuro, 100% = brillante
 En este modo el sensor de color emite una luz y mide la cantidad reflejada hacia si mismo desde la superficie que se está probando. En cuanto a la intensidad 
 de la luz, se mide como porcentaje del 0 al 100. Siendo 0 el mas oscuro y 100 el más brillante.
 
-### Intensidad de luz ambiental (solo Python):
 
-en este modo, el sensor de color mide la cantidad de luz en su entorno, sin producir su propia fuente de luz. La intensidad
-de luz ambiental, se mide como un porcentaje del 0 al 100. Siendo 0 muy oscuro y 100 muy brillante.
-Esto significa que su robot puede estar programado para emitir una alarma al salir el sol por la mañana o para detenerse si las luces se apagan.
+### Rgbi:
+
+Obtiene la intensidad general del color y la del verde, el rojo y el azul. Además este devuelve tupla[rojo:int,verde: int, azul: int, intensidad: int]
+
+Parámetros:
+puerto: int
+Un puerto del submódulo port en el módulo hub.
+
 
 ## Qué tipo de materiales afectan la lectura del Sensor de Color:
 En cuanto al material no se menciona nada de cómo afecta la frecuencia de muestreo. Sin embargo dependiendo del contexto puede afectar la posición del sensor, si sucede algo como esto hay que col0car el sensor en un ángulo específico.

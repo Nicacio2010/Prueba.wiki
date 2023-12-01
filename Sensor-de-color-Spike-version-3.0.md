@@ -51,6 +51,14 @@ Un puerto del submódulo port en el módulo hub.
 En cuanto al material no se menciona nada de cómo afecta la frecuencia de muestreo. Sin embargo dependiendo del contexto puede afectar la posición del sensor, si sucede algo como esto hay que col0car el sensor en un ángulo específico.
 
 
+## Qué fallas tiene el Sensor de Color LEGO Spike:
+
+El Sensor de Color LEGO Spike presenta algunas fallas las cuáles son:
+
+* Falla de conexión:
+Si el Sensor de Color no está conectado correctamente este no funcionará.
+
+
 
 
 

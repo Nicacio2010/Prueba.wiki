@@ -72,3 +72,59 @@ A continuación dejare un ejemplo de un seguidor de línea utilizando los Sensor
 * Blanco y Negro
 * Negro y Blanco
 * Negro y Negro
+
+```python
+from hub import light_matrix,port
+import runloop,color_sensor, color
+import motor_pair
+
+sensor_i=0
+sensor_d=1
+
+async def main():
+    motor_pair.pair(motor_pair.PAIR_1, 4, 5)
+    while True:
+        if color_sensor.color(sensor_i) is color.WHITE and color_sensor.color(sensor_d) is color.WHITE:
+            motor_pair.move(0,0)
+        elif color_sensor.color(sensor_i) is color.WHITE and color_sensor.color(sensor_d) is color.BLACK:
+            motor_pair.move(0,90)
+        elif color_sensor.color(sensor_i) is color.BLACK and color_sensor.color(sensor_d) is color.WHITE:
+            motor_pair.move(0,-90)
+        elif color_sensor.color(sensor_i) is color.BLACK and color_sensor.color(sensor_d) is color.BLACK:
+            motor_pair.move(0,0)              
+        else:
+            motor_pair.stop(0)
+        
+
+runloop.run(main())
+```
+En este ejemplo podrán ver un Seguidor de Línea proporcionado de un solo Sensor de Color:
+
+```python
+from hub import light_matrix
+import runloop
+import motor_pair
+import color_sensor
+import math
+import time
+from hub import port
+
+async def main():
+    # write your code here
+    await light_matrix.write("Hi!")
+    motor_pair.pair(motor_pair.PAIR_1,port.C,port.D)
+    start_time = time.ticks_ms()
+    while time.ticks_ms() - start_time < 5000:
+        motor_pair.move(motor_pair.PAIR_1,(math.floor(-3/5)*color_sensor.reflection(port.B)+30),velocity=280)
+        #steering uses gradient/intercept method line equation y = mx + b
+        #y = steering value, x = light reflection, b = steering value when reflection is = 0
+        #when sensor = 50, steering = 0
+        #when sensor = 0, steering = 30
+        #when sensor = 100, steering = -30
+        #steering = (m * reflected light) + 30
+        #m = -100 / 60 = -3/5
+        
+    motor_pair.stop(motor_pair.PAIR_1)
+
+runloop.run(main())
+``` 

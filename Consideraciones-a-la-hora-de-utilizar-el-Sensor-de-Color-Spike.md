@@ -4,3 +4,6 @@ En el modo "Color" este te da datos menos precisos es decir puede resultar menos
 
 Para programar con el modo Reflection se tiene que poner esto:
 `color_sensor.refelction(port:int)`
+Además si el material del color es muy reflectivo este puede detectar color Blanco, por ejemplo si el color de la superficie es Verde y la superficie del Color es muy refelctiva el Sensor va a detectar color Blanco.
+
+

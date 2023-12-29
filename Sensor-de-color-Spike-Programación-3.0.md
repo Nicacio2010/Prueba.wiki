@@ -64,4 +64,11 @@ Devuelve tuple[red: int, green: int, blue: int, intensity: int]
 
 port: int
 
+
 Un puerto de submódulo `port` en el módulo `hub`
+
+A continuación dejare un ejemplo de un seguidor de línea utilizando los Sensores de Colores de LEGO Spike en modo "Color" contemplando 4 casos
+* Doble Blanco 
+* Blanco y Negro
+* Negro y Blanco
+* Negro y Negro

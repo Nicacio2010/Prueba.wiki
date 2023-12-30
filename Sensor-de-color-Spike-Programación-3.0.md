@@ -74,29 +74,52 @@ A continuación dejare un ejemplo de un seguidor de línea utilizando los Sensor
 * Negro y Negro
 
 ```python
+#Zona de Importaciones aquí abajo
 from hub import light_matrix,port
 import runloop,color_sensor, color
 import motor_pair
 
+#Aquí creamos una variable de los Sensores de Color derecho e izquierdo los cuáles son 0 y 1.
 sensor_i=0
 sensor_d=1
 
+#Luego colocamos una "Función Asincrónica" la cuál es la función principal del programa.
 async def main():
+
+#Acá defino el par de motores 1, los cuáles están colocados en los puertos 4 y 5.
     motor_pair.pair(motor_pair.PAIR_1, 4, 5)
+   #Luego hicimos un ciclo "While Verdadero"
     while True:
+
+       #Aquí puse un "if" el cuál dice que si el sensor de color de la izquierda detecta "Blanco" y el sensor de color de la derecha detecta "Blanco" el 
+       #el par de motores se mueven recto es decir (0,0).
+
         if color_sensor.color(sensor_i) is color.WHITE and color_sensor.color(sensor_d) is color.WHITE:
             motor_pair.move(0,0)
+       
+       #Aquí coloqué un "elif" el cuál dice que si el Sensor de color izquierdo detecta "Blanco" y el Sensor de color detecta "Negro" 
+       #el par de motores se mueven uno acelerando y el otro girando 90 en el valor de "Steering" es decir "Giro".  
         elif color_sensor.color(sensor_i) is color.WHITE and color_sensor.color(sensor_d) is color.BLACK:
             motor_pair.move(0,90)
+        
+        #En este otro elif se dice que si el Sensor de color izquierdo detecta "Blanco" y el Sensor de color derecho detecta "Negro"
+        #el par de motores se mueven uno acelerando y el otro girando -90 en el valor de Steering.
         elif color_sensor.color(sensor_i) is color.BLACK and color_sensor.color(sensor_d) is color.WHITE:
             motor_pair.move(0,-90)
+        
+        #Aquí se indica que si el Sensor de color izquierdo detecta "Negro" y el Sensor de color derecho detecta "Negro"
+        #el par de motores se mueven recto es decir (0,0)    
         elif color_sensor.color(sensor_i) is color.BLACK and color_sensor.color(sensor_d) is color.BLACK:
             motor_pair.move(0,0)              
+        
+        #Finalmente en este else se detiene el par de motores es decir (0,0)
+        
         else:
             motor_pair.stop(0)
         
 
 runloop.run(main())
+
 ```
 En este ejemplo podrán ver un Seguidor de Línea proporcionado de un solo Sensor de Color:
 
